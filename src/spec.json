@@ -1,0 +1,210 @@
+{
+  "title": "Agenda degli eventi culturali",
+  "description": "Calendario di eventi della biblioteca con iscrizioni e disponibilità dei posti.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "calendario-eventi",
+      "title": "Calendario eventi",
+      "description": "Consulta gli appuntamenti culturali e verifica i posti disponibili.",
+      "metrics": [
+        {
+          "label": "Eventi in programma",
+          "value": "8"
+        },
+        {
+          "label": "Posti disponibili",
+          "value": "42"
+        },
+        {
+          "label": "Iscrizioni ricevute",
+          "value": "76"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Evento",
+        "Luogo",
+        "Posti disponibili",
+        "Iscrizioni"
+      ],
+      "rows": [
+        [
+          "18/06/2026",
+          "10:00",
+          "Storie tra le nuvole",
+          "Sala Lumo",
+          "8",
+          "12"
+        ],
+        [
+          "19/06/2026",
+          "16:30",
+          "Laboratorio di carta stellare",
+          "Atelier Vela",
+          "4",
+          "14"
+        ],
+        [
+          "20/06/2026",
+          "11:00",
+          "Incontro con Nubi di Carta",
+          "Sala Lumo",
+          "6",
+          "18"
+        ],
+        [
+          "21/06/2026",
+          "17:00",
+          "Letture al tramonto",
+          "Giardino delle Pagine",
+          "3",
+          "17"
+        ],
+        [
+          "22/06/2026",
+          "15:00",
+          "Piccolo teatro delle ombre",
+          "Sala Vela",
+          "7",
+          "9"
+        ],
+        [
+          "23/06/2026",
+          "10:30",
+          "Esplora il libro illustrato",
+          "Sala Lumo",
+          "5",
+          "11"
+        ],
+        [
+          "24/06/2026",
+          "17:30",
+          "Officina di poesia breve",
+          "Atelier Vela",
+          "4",
+          "13"
+        ],
+        [
+          "25/06/2026",
+          "16:00",
+          "Racconti in cerchio",
+          "Giardino delle Pagine",
+          "5",
+          "10"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Evento",
+        "Luogo",
+        "Posti disponibili",
+        "Iscrizioni"
+      ]
+    },
+    {
+      "id": "iscrizioni-eventi",
+      "title": "Iscrizioni",
+      "description": "Consulta le adesioni ai prossimi eventi e i relativi stati.",
+      "metrics": [
+        {
+          "label": "Iscrizioni totali",
+          "value": "12"
+        },
+        {
+          "label": "Confermate",
+          "value": "8"
+        },
+        {
+          "label": "In attesa",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Evento",
+        "Partecipante",
+        "Stato",
+        "Posti richiesti"
+      ],
+      "rows": [
+        [
+          "18/06/2026",
+          "10:00",
+          "Storie tra le nuvole",
+          "Lumo Riva",
+          "Confermata",
+          "1"
+        ],
+        [
+          "19/06/2026",
+          "16:30",
+          "Laboratorio di carta stellare",
+          "Vela Neri",
+          "Confermata",
+          "2"
+        ],
+        [
+          "20/06/2026",
+          "11:00",
+          "Incontro con Nubi di Carta",
+          "Nubi Sera",
+          "In attesa",
+          "1"
+        ],
+        [
+          "21/06/2026",
+          "17:00",
+          "Letture al tramonto",
+          "Riva Lume",
+          "Confermata",
+          "1"
+        ],
+        [
+          "22/06/2026",
+          "15:00",
+          "Piccolo teatro delle ombre",
+          "Sera Vela",
+          "In attesa",
+          "2"
+        ],
+        [
+          "23/06/2026",
+          "10:30",
+          "Esplora il libro illustrato",
+          "Neri Lumo",
+          "Confermata",
+          "1"
+        ],
+        [
+          "24/06/2026",
+          "17:30",
+          "Officina di poesia breve",
+          "Lume Nubi",
+          "Annullata",
+          "1"
+        ],
+        [
+          "25/06/2026",
+          "16:00",
+          "Racconti in cerchio",
+          "Vela Riva",
+          "In attesa",
+          "1"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Evento",
+        "Partecipante",
+        "Stato",
+        "Posti richiesti"
+      ]
+    }
+  ],
+  "layout": "agenda"
+}
